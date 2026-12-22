@@ -13,7 +13,7 @@
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <DebugType>none</DebugType>
 
-    <GameDir Condition="'$(GameDir)' == ''">F:\SteamLibrary\steamapps\common\UntilYouFall</GameDir>
+    <GameDir Condition="'$(GameDir)' == ''">D:\Games\Steam\steamapps\common\UntilYouFall</GameDir>
     <GameModsDir>$(GameDir)\Mods\</GameModsDir>
     <Il2CppDir>$(GameDir)\MelonLoader\Il2CppAssemblies</Il2CppDir>
     <MelonDir>$(GameDir)\MelonLoader\net6</MelonDir>

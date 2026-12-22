@@ -20,7 +20,7 @@ In `UserData/MelonPreferences.cfg`, category `UntilYouFall_bhaptics`:
 - `LogHapticEvents`: log every played event
 
 ## Building
-Set `GameDir` in the .csproj if your game is not in `F:\SteamLibrary\steamapps\common\UntilYouFall`.
+Set `GameDir` in the .csproj if your game is not in `D:\Games\Steam\steamapps\common\UntilYouFall`.
 The build copies the DLLs into the game's `Mods` folder and creates `Releases\UntilYouFall_bhaptics.zip`.
 
 The `bHaptics` folder contains the original .tact patterns. They are not part of the release, the events come from the bHaptics developer portal.
