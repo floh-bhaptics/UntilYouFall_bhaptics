@@ -28,11 +28,11 @@ namespace UntilYouFall_bhaptics
 {
     public class UntilYouFall_bhaptics : MelonMod
     {
-        public const string ModVersion = "2.1.0";
+        public const string ModVersion = "2.1.1";
 
         // Analysis mode for testing: forces event logging on and logs the details of every hit.
         // Set to false for the release build.
-        public const bool AnalysisLogging = true;
+        public const bool AnalysisLogging = false;
 
         public static TactsuitVR tactsuitVr;
 
