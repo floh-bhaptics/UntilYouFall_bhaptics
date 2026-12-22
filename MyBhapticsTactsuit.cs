@@ -15,8 +15,8 @@ namespace MyBhapticsTactsuit
     public class TactsuitVR
     {
         // From the bHaptics developer portal (https://developer.bhaptics.com): the project's app ID and API key
-        private static readonly string AppId = "";
-        private static readonly string ApiKey = "";
+        private static readonly string AppId = "6b2a69d7a9306f0c5b0a8273";
+        private static readonly string ApiKey = "Oj7oev9QDG9Oi0nTc1RF";
 
         public bool suitDisabled = true;
         private static ManualResetEvent HeartBeat_mrse = new ManualResetEvent(false);
